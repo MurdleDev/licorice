@@ -1,0 +1,15 @@
+[package]
+name = "licorice"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+minecraft = { path = "minecraft" }
+tokio = { version = "1", features = ["full"] }
+env_logger = "0.11.8"
+log = "0.4.27"
+ctrlc = "3.4.7"
+tokio-byteorder = "0.3.0"
+clap = { version = "4.5.47", features = ["derive"] }
+serde = { version = "1.0.219", features = ["derive"] }
+serde_json = "1.0.144"

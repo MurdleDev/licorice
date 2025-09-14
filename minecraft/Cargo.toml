@@ -1,0 +1,11 @@
+[package]
+name = "minecraft"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+tokio-byteorder = "0.3.0"
+flate2 = { version = "1.0.17", features = ["zlib-rs"], default-features = false }
+luna_nbt = { version = "0.0.3" }
+serde = { version = "1.0.219", features = ["derive"] }
